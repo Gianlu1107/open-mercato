@@ -71,6 +71,7 @@ import {
   resolveCreatorUserId,
   ensureDictionaryEntry,
   invalidateDictionaryKindCaches,
+  callerCanManageCustomerSettings,
   emitQueryIndexDeleteEvents,
   emitQueryIndexUpsertEvents,
   type QueryIndexEventEntry,
@@ -88,7 +89,6 @@ import { E } from '#generated/entities.ids.generated'
 import { findWithDecryption, findOneWithDecryption } from '@open-mercato/shared/lib/encryption/find'
 import { deriveDisplayName, isDerivedDisplayName } from '../lib/displayName'
 import { applyRelationshipHealth } from '../lib/relationshipHealth'
-import { callerCanManageCustomerSettings } from '../lib/relatedRecordAccess'
 import { normalizeRelationshipHealth } from '../lib/relationshipHealthConstants'
 import {
   loadPersonCompanyLinks,
